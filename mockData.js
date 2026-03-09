@@ -12,7 +12,7 @@ export const userData = {
 }
 
 //Order Mock Data
-export const orderData = {
+export const foodOrder = {
     name :"shiro",
     orderNumber : 123,
     date : "2024-06-01",
