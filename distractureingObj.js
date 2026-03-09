@@ -1,17 +1,17 @@
 import { userData } from "./mockData.js";
 
 //Assigne them to vairable 
-// const firsName = userData.firsName;
-// const lastName = userData.lastName;
-// const age = userData.age;
+ const firstname = userData.firstname;
+ const lastname = userData.lastname;
+const sex = userData.sex;
 
 // with distrcturing
-const { firstname ,lastname, sex } = userData;
+//const { firstname ,lastname, sex } = userData;
 
 export function testDistractiringObj()
 {
-  console.log("Object Distracturing");
-  console.log(firstname, lastname, sex);
+  console.log("Object without Distracturing");
+  console.log(firstname, lastname,sex);
 
 }
 
