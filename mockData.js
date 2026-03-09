@@ -1,7 +1,7 @@
 //List
 export const listofItems =["apple","banana","orange"];
-// export const listofNumbersOne =[1,2,3,4,5];
-// export const listofNumbersTwo =[6,7,8,9,10];
+export const listofNumbersOne =[1,2,3,4,5];
+export const listofNumbersTwo =[6,7,8,9,10];
 
 
 //user data
