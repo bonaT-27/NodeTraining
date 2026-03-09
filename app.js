@@ -1,4 +1,4 @@
-const mathLab =require('./mathfunc');
+import * as mathLab from "./mathfunc.js"; //ES6 way of importing all the functions.
 console.log("This is node training");
 console.log("this is module 1")
 const result = mathLab.add(12,12);
