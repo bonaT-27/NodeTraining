@@ -17,6 +17,10 @@
 // //testArrowFunctions(); //calling the test function to test the arrow functions.
 
 //Distractiuring 
-import { testDestructureingArrays } from "./distractureingArrays.js";
-// //Test Distracturing 
- testDestructureingArrays();
+// import { testDestructureingArrays } from "./distractureingArrays.js";
+// // //Test Distracturing 
+//  testDestructureingArrays();
+ //Distracturing Objects
+ import {testDistractiringObj} from "./distractureingObj.js";
+
+    testDistractiringObj();
