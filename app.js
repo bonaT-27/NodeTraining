@@ -21,6 +21,8 @@
 // // //Test Distracturing 
 //  testDestructureingArrays();
  //Distracturing Objects
- import {testDistractiringObj} from "./distractureingObj.js";
+//  import {testDistractiringObj} from "./distractureingObj.js";
 
-    testDistractiringObj();
+//     testDistractiringObj();
+import { testRestOpArrays} from "./restOpArray.js";    
+testRestOpArrays();
