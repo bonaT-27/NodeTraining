@@ -1,4 +1,6 @@
 import * as mathLab from "./mathfunc.js"; //ES6 way of importing all the functions.
+import {listofItems,userData} from './mockData.js' //Importing mock data
+import {DIVIDE_BY_TWO} from './constant.js'; //Importing constants
 console.log("This is node training");
 console.log("this is module 1")
 const result = mathLab.add(12,12);
@@ -7,4 +9,8 @@ console.log("The Sub is : ", mathLab.subtract(12,6) );
 console.log("The Mul is : ", mathLab.multiply(12,6) );
 console.log("The Div is : ", mathLab.divide(12,6) );
 console.log("The Rem is : ", mathLab.rem(12,5) );
+
+console.log("the constants is : ", DIVIDE_BY_TWO);
+console.log("the list of items is : ", listofItems);
+console.log("the user data is : ", userData);
 

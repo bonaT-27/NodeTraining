@@ -1,3 +1,5 @@
+import {} from './constant.js';  //Importing constants
+import {} from './mockData.js';  //Importing mock data 
 //Adding two numbers
 export function add(a, b) {
     return a + b;
