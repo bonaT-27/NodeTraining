@@ -28,6 +28,14 @@ export function rem(a, b) {
     }
     return a % b;
 }
+export function testModuleExportAndFunctions(){
+    console.log("The Sum is : " , add(12,12));
+    console.log("The Sub is : ", subtract(12,6) );
+    console.log("The Mul is : ", multiply(12,6) );
+    console.log("The Div is : ", divide(12,6) );
+    console.log("The Rem is : ", rem(12,5) );    
+}
+
 
 // //Exporting the functions for use in other files
 // module.exports = {

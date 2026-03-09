@@ -5,3 +5,7 @@ export const userData = {
     lastname :"Tamirat",
     sex :"Male"
 }
+export function testObjectAndArray(){
+    console.log("the list of items is : ", listofItems);
+    console.log("the user data is : ", userData);
+}
