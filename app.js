@@ -30,5 +30,6 @@
 // testRestOpObjs();
 // import { testSpreadOpArrays } from "./spreadOp.js";
 // testSpreadOpArrays();
-import { testSumOfNumbers } from "./spreadSummation.js";
-testSumOfNumbers();
+// import { testSumOfNumbers } from "./spreadSummation.js";
+// testSumOfNumbers();
+///ASYNC
