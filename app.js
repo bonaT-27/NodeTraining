@@ -26,5 +26,7 @@
 //     testDistractiringObj();
 // import { testRestOpArrays} from "./restOpArray.js";    
 // testRestOpArrays();
-import { testRestOpObjs } from "./restOpObj.js";
-testRestOpObjs();
+// import { testRestOpObjs } from "./restOpObj.js";
+// testRestOpObjs();
+import { testSpreadOpArrays } from "./spreadOp.js";
+testSpreadOpArrays();
