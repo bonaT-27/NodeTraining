@@ -32,6 +32,16 @@ fetchData()
     console.log(data);
     }
 )
-.catch(err => console.log(err.message));
+.catch(err => console.log(err.message))
+.finally(()=>console.log("This always excute"));
+
+
+//How do u change this to Async await
+
+
+
+
+
+
 
 
