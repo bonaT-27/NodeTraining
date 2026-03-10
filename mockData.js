@@ -5,7 +5,7 @@ export const listofNumbersTwo =[6,7,8,9,10];
 
 
 //user data
-export const userData = {
+export const userData1 = {
     firstname :"Bona",
     lastname :"Tamirat",
     sex :"Male"
@@ -17,12 +17,23 @@ export const userData2 = {
 }
 
 //Order Mock Data
-export const foodOrder = {
+export const foodOrder1 = {
     name :"shiro",
     orderNumber : 123,
     date : "2024-06-01",
-    hotel :"Abissinia"
+    hotel :"Abissinia",
+    price: 20,
+    currency :"ETB"
 };
+export const foodOrder2 = {
+    name :"Bayinet",
+    orderNumber : 123,
+    date : "2024-06-01",
+    hotel :"Tayitu",
+     price: 60,
+    currency :"ETB"
+};
+
 export const post1 = {
     title : "Title of Post1",
     body : "Text Body1",
@@ -44,8 +55,8 @@ export const notfication2 ={
     body: "Notification Body2",
     Icon: "Icon2"
 }
-
-export const users =[userData, userData2];
+export const orders = [foodOrder1, foodOrder2];
+export const users =[userData1, userData2];
 export const posts =[post1, post2];
 export const notifications = [notfication1,notfication2];
 export function testObjectAndArray(){
