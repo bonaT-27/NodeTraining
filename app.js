@@ -28,5 +28,7 @@
 // testRestOpArrays();
 // import { testRestOpObjs } from "./restOpObj.js";
 // testRestOpObjs();
-import { testSpreadOpArrays } from "./spreadOp.js";
-testSpreadOpArrays();
+// import { testSpreadOpArrays } from "./spreadOp.js";
+// testSpreadOpArrays();
+import { testSumOfNumbers } from "./spreadSummation.js";
+testSumOfNumbers();
